@@ -4,10 +4,10 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "Coal", image: "https://pmisg.com/wp-content/uploads/2016/09/coal.2-300x300.jpg", page: "ProductsCoal" },
-  { name: "Rice", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-95-300x300.jpg", page: "ProductsRice" },
-  { name: "Soft Commodities", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-3-300x300.jpg", page: "ProductsSoftCommodities" },
-  { name: "Used Tyres", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-92-300x300.jpg", page: "ProductsUsedTyres" },
+  { name: "Coal", image: "/fargomeridian.com/assets/external/asset-169.jpg", page: "ProductsCoal" },
+  { name: "Rice", image: "/fargomeridian.com/assets/external/asset-198.jpg", page: "ProductsRice" },
+  { name: "Soft Commodities", image: "/fargomeridian.com/assets/external/asset-172.jpg", page: "ProductsSoftCommodities" },
+  { name: "Used Tyres", image: "/fargomeridian.com/assets/external/asset-193.jpg", page: "ProductsUsedTyres" },
 ];
 
 export default function ProductsOthers() {

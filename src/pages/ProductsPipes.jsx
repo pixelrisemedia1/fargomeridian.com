@@ -4,9 +4,9 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "MS Pipes", image: "https://pmisg.com/wp-content/uploads/2016/09/MS-Pipes-300x290.jpg", page: "ProductsMSPipes" },
-  { name: "MS Galvanized Pipes", image: "https://pmisg.com/wp-content/uploads/2016/09/2pipe-1-300x300.png", page: "ProductsMSGalvanizedPipes" },
-  { name: "Seamless Pipes", image: "https://pmisg.com/wp-content/uploads/2016/09/Seamless-Pipe-600x600.jpg", page: "ProductsSeamlessPipes" },
+  { name: "MS Pipes", image: "/fargomeridian.com/assets/external/asset-150.jpg", page: "ProductsMSPipes" },
+  { name: "MS Galvanized Pipes", image: "/fargomeridian.com/assets/external/asset-089.png", page: "ProductsMSGalvanizedPipes" },
+  { name: "Seamless Pipes", image: "/fargomeridian.com/assets/external/asset-159.jpg", page: "ProductsSeamlessPipes" },
 ];
 
 export default function ProductsPipes() {

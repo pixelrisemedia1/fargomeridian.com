@@ -11,7 +11,7 @@ export default function ProductsSidePlateCuttings() {
   return (
     <ProductTemplate
       title="Side Plate Cuttings"
-      image="https://pmisg.com/wp-content/uploads/2016/09/Side-Plate-Cuttings-600x600.jpg"
+      image="/fargomeridian.com/assets/external/asset-161.jpg"
       description="These Side plate cuttings are generated during Prime HR plates production."
       specifications={specifications}
     />

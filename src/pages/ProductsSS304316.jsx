@@ -5,7 +5,7 @@ export default function ProductsSS304316() {
   return (
     <ProductTemplate
       title="SS 304 and SS 316"
-      image="https://pmisg.com/wp-content/uploads/2016/09/image2-600x600.jpg"
+      image="/fargomeridian.com/assets/external/asset-206.jpg"
       description="High-quality Stainless Steel scrap in grades 304 and 316, suitable for steel mills and foundries."
     />
   );

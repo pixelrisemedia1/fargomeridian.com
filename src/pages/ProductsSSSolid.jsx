@@ -4,9 +4,9 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "SS 430 and SS 410", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-90-300x300.jpg", page: "ProductsSS430410" },
-  { name: "SS 201", image: "https://pmisg.com/wp-content/uploads/2016/09/2-18-300x300.jpg", page: "ProductsSS201" },
-  { name: "SS 304 and SS 316", image: "https://pmisg.com/wp-content/uploads/2016/09/image2-300x300.jpg", page: "ProductsSS304316" },
+  { name: "SS 430 and SS 410", image: "/fargomeridian.com/assets/external/asset-190.jpg", page: "ProductsSS430410" },
+  { name: "SS 201", image: "/fargomeridian.com/assets/external/asset-069.jpg", page: "ProductsSS201" },
+  { name: "SS 304 and SS 316", image: "/fargomeridian.com/assets/external/asset-205.jpg", page: "ProductsSS304316" },
 ];
 
 export default function ProductsSSSolid() {

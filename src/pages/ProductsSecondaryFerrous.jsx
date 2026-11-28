@@ -4,13 +4,13 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "HRPO / CR1B Sheets", image: "https://pmisg.com/wp-content/uploads/2016/09/HRPO-300x300.jpg", page: "ProductsHRPO" },
-  { name: "GI Coils", image: "https://pmisg.com/wp-content/uploads/2016/09/2.GI-Coils-Eruo-300x300.jpg", page: "ProductsGICoils" },
-  { name: "Cover Sheets", image: "https://pmisg.com/wp-content/uploads/2016/09/IMG_1425-300x300.jpg", page: "ProductsCoverSheets" },
-  { name: "EG Cut Sheets", image: "https://pmisg.com/wp-content/uploads/2016/09/2.secc-2-300x300.jpg", page: "ProductsEGCutSheets" },
-  { name: "Silicon Coils", image: "https://pmisg.com/wp-content/uploads/2016/09/20150305_091730-300x300.jpg", page: "ProductsSiliconCoils" },
-  { name: "Tinplate Sheets", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-82-300x300.jpg", page: "ProductsTinplateSheets" },
-  { name: "EG Sheets", image: "https://pmisg.com/wp-content/uploads/2016/11/2.-300x300.jpg", page: "ProductsEGSheets" },
+  { name: "HRPO / CR1B Sheets", image: "/fargomeridian.com/assets/external/asset-138.jpg", page: "ProductsHRPO" },
+  { name: "GI Coils", image: "/fargomeridian.com/assets/external/asset-082.jpg", page: "ProductsGICoils" },
+  { name: "Cover Sheets", image: "/fargomeridian.com/assets/external/asset-142.jpg", page: "ProductsCoverSheets" },
+  { name: "EG Cut Sheets", image: "/fargomeridian.com/assets/external/asset-084.jpg", page: "ProductsEGCutSheets" },
+  { name: "Silicon Coils", image: "/fargomeridian.com/assets/external/asset-086.jpg", page: "ProductsSiliconCoils" },
+  { name: "Tinplate Sheets", image: "/fargomeridian.com/assets/external/asset-175.jpg", page: "ProductsTinplateSheets" },
+  { name: "EG Sheets", image: "/fargomeridian.com/assets/external/asset-215.jpg", page: "ProductsEGSheets" },
 ];
 
 export default function ProductsSecondaryFerrous() {

@@ -4,10 +4,10 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "End Plates", image: "https://pmisg.com/wp-content/uploads/2016/09/End-Plates-300x300.jpg", page: "ProductsEndPlates" },
-  { name: "Half Moon Pipes", image: "https://pmisg.com/wp-content/uploads/2016/09/Half-Moon-Pipes-300x300.jpg", page: "ProductsHalfMoonPipes" },
-  { name: "H Beams", image: "https://pmisg.com/wp-content/uploads/2016/09/H-Beams-300x300.jpg", page: "ProductsHBeams" },
-  { name: "Side Plate Cuttings", image: "https://pmisg.com/wp-content/uploads/2016/09/Side-Plate-Cuttings-300x300.jpg", page: "ProductsSidePlateCuttings" },
+  { name: "End Plates", image: "/fargomeridian.com/assets/external/asset-127.jpg", page: "ProductsEndPlates" },
+  { name: "Half Moon Pipes", image: "/fargomeridian.com/assets/external/asset-140.jpg", page: "ProductsHalfMoonPipes" },
+  { name: "H Beams", image: "/fargomeridian.com/assets/external/asset-130.jpg", page: "ProductsHBeams" },
+  { name: "Side Plate Cuttings", image: "/fargomeridian.com/assets/external/asset-160.jpg", page: "ProductsSidePlateCuttings" },
 ];
 
 export default function ProductsRerollableScrap() {

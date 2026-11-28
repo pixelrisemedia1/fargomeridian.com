@@ -12,7 +12,7 @@ export default function ProductsCRCoils() {
   return (
     <ProductTemplate
       title="CR Coils"
-      image="https://pmisg.com/wp-content/uploads/2016/09/CR-Coil.1.jpg"
+      image="/fargomeridian.com/assets/external/asset-100.jpg"
       description="We offer Cold Rolled Coils which are manufactured in compliance with international quality standards. These are available in various grades and sizes to fulfill the specific requirements of the clients:"
       specifications={specifications}
     />

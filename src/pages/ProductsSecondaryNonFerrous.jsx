@@ -4,9 +4,9 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "Secondary Aluminium Ingots", image: "https://pmisg.com/wp-content/uploads/2016/11/20160801_170100-300x300.jpg", page: "ProductsSecondaryAluminiumIngots" },
-  { name: "Secondary Lead Ingots", image: "https://pmisg.com/wp-content/uploads/2016/11/Secondary_Lead_Ingots-300x300.jpg", page: "ProductsSecondaryLeadIngots" },
-  { name: "SS Coils", image: "https://pmisg.com/wp-content/uploads/2016/09/secondary_stainless_steel_coils-300x300.jpg", page: "ProductsSecondarySSCoils" },
+  { name: "Secondary Aluminium Ingots", image: "/fargomeridian.com/assets/external/asset-217.jpg", page: "ProductsSecondaryAluminiumIngots" },
+  { name: "Secondary Lead Ingots", image: "/fargomeridian.com/assets/external/asset-219.jpg", page: "ProductsSecondaryLeadIngots" },
+  { name: "SS Coils", image: "/fargomeridian.com/assets/external/asset-209.jpg", page: "ProductsSecondarySSCoils" },
 ];
 
 export default function ProductsSecondaryNonFerrous() {

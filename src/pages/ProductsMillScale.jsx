@@ -4,7 +4,7 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "Mill Scale", image: "https://pmisg.com/wp-content/uploads/2016/09/2-16-300x300.jpg", page: "ProductsMillScaleProduct" },
+  { name: "Mill Scale", image: "/fargomeridian.com/assets/external/asset-065.jpg", page: "ProductsMillScaleProduct" },
 ];
 
 export default function ProductsMillScale() {

@@ -5,7 +5,7 @@ export default function ProductsSeamlessPipes() {
   return (
     <ProductTemplate
       title="Seamless Pipes"
-      image="https://pmisg.com/wp-content/uploads/2016/09/Seamless-Pipe-600x600.jpg"
+      image="/fargomeridian.com/assets/external/asset-159.jpg"
       description="Premium quality Mild Steel Seamless Pipes. Available in various specifications, these products are fabricated utilizing quality-approved raw material and other basic components at manufacturer's end. Grade & Size: As per clients' specifications and requirement."
     >
       <div className="mt-8">

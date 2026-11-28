@@ -4,16 +4,16 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const subcategories = [
-  { name: "Rerollable Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/End-Plates-300x300.jpg", page: "ProductsRerollableScrap" },
+  { name: "Rerollable Scrap", image: "/fargomeridian.com/assets/external/asset-127.jpg", page: "ProductsRerollableScrap" },
 ];
 
 const products = [
-  { name: "HMS", image: "https://pmisg.com/wp-content/uploads/2016/09/HMSscrap-300x300.jpg", page: "ProductsHMS" },
-  { name: "PNS", image: "https://pmisg.com/wp-content/uploads/2016/09/image-1-300x300.jpeg", page: "ProductsPNS" },
-  { name: "Shredded Scrap/Ball Mill Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/2-7-300x300.jpg", page: "ProductsShreddedScrap" },
-  { name: "MS Turnings", image: "https://pmisg.com/wp-content/uploads/2016/09/Steel-Turnings.pic7_-300x300.jpg", page: "ProductsMSTurnings" },
-  { name: "Tyre Wire Bundles (Pyrolysis Processed)", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-84-300x300.jpg", page: "ProductsTyreWireBundles" },
-  { name: "Tinplate Bundles", image: "https://pmisg.com/wp-content/uploads/2016/09/pic2-300x300.jpg", page: "ProductsTinplateBundles" },
+  { name: "HMS", image: "/fargomeridian.com/assets/external/asset-132.jpg", page: "ProductsHMS" },
+  { name: "PNS", image: "/fargomeridian.com/assets/external/asset-203.jpeg", page: "ProductsPNS" },
+  { name: "Shredded Scrap/Ball Mill Scrap", image: "/fargomeridian.com/assets/external/asset-072.jpg", page: "ProductsShreddedScrap" },
+  { name: "MS Turnings", image: "/fargomeridian.com/assets/external/asset-164.jpg", page: "ProductsMSTurnings" },
+  { name: "Tyre Wire Bundles (Pyrolysis Processed)", image: "/fargomeridian.com/assets/external/asset-178.jpg", page: "ProductsTyreWireBundles" },
+  { name: "Tinplate Bundles", image: "/fargomeridian.com/assets/external/asset-207.jpg", page: "ProductsTinplateBundles" },
 ];
 
 export default function ProductsScrapFerrous() {

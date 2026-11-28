@@ -5,7 +5,7 @@ export default function ProductsEGSheets() {
   return (
     <ProductTemplate
       title="EG Sheets"
-      image="https://pmisg.com/wp-content/uploads/2016/11/2..jpg"
+      image="/fargomeridian.com/assets/external/asset-216.jpg"
       description="We offer Secondary/ Prime Overrolled EG Coils & Sheets in various thickness & width."
     />
   );

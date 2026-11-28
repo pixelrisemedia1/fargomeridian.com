@@ -73,7 +73,7 @@ export default function AssociatedOperation() {
           >
             <div className="h-64 overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&h=500&fit=crop"
+                src="/fargomeridian.com/assets/external/asset-022.jpg"
                 alt="Processing Facility"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
@@ -97,7 +97,7 @@ export default function AssociatedOperation() {
           >
             <div className="h-64 overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?w=800&h=500&fit=crop"
+                src="/fargomeridian.com/assets/external/asset-010.jpg"
                 alt="Global Networks"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />

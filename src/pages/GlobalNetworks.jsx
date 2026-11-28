@@ -4,21 +4,21 @@ import AboutSidebar from "../components/about/AboutSidebar";
 const SHORT = "Fargo Meridian";
 
 const ports = [
-  { name: "Singapore", country: "Singapore", lat: 1.3521, lng: 103.8198, image: "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=800&h=500&fit=crop" },
-  { name: "Rotterdam", country: "Netherlands", lat: 51.9244, lng: 4.4777, image: "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800&h=500&fit=crop" },
-  { name: "Shanghai", country: "China", lat: 31.2304, lng: 121.4737, image: "https://images.unsplash.com/photo-1548919973-5cef591cdbc9?w=800&h=500&fit=crop" },
-  { name: "Dubai", country: "UAE", lat: 25.2048, lng: 55.2708, image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&h=500&fit=crop" },
-  { name: "Los Angeles", country: "USA", lat: 34.0522, lng: -118.2437, image: "https://images.unsplash.com/photo-1580655653885-65763b2597d0?w=800&h=500&fit=crop" },
-  { name: "Hamburg", country: "Germany", lat: 53.5511, lng: 9.9937, image: "https://images.unsplash.com/photo-1564221710304-0b37c8b9d729?w=800&h=500&fit=crop" },
+  { name: "Singapore", country: "Singapore", lat: 1.3521, lng: 103.8198, image: "/fargomeridian.com/assets/external/asset-009.jpg" },
+  { name: "Rotterdam", country: "Netherlands", lat: 51.9244, lng: 4.4777, image: "/fargomeridian.com/assets/external/asset-025.jpg" },
+  { name: "Shanghai", country: "China", lat: 31.2304, lng: 121.4737, image: "/fargomeridian.com/assets/external/asset-013.jpg" },
+  { name: "Dubai", country: "UAE", lat: 25.2048, lng: 55.2708, image: "/fargomeridian.com/assets/external/asset-006.jpg" },
+  { name: "Los Angeles", country: "USA", lat: 34.0522, lng: -118.2437, image: "/fargomeridian.com/assets/external/asset-021.jpg" },
+  { name: "Hamburg", country: "Germany", lat: 53.5511, lng: 9.9937, image: "/fargomeridian.com/assets/external/asset-016.jpg" },
   { name: "Hong Kong", country: "China", lat: 22.302711, lng: 114.177216, image: "/fargomeridian.com/assets/source-image-10.png" },
-  { name: "Mumbai", country: "India", lat: 19.0760, lng: 72.8777, image: "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800&h=500&fit=crop" },
-  { name: "Tokyo", country: "Japan", lat: 35.6762, lng: 139.6503, image: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&h=500&fit=crop" },
-  { name: "New York", country: "USA", lat: 40.7128, lng: -74.0060, image: "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&h=500&fit=crop" },
-  { name: "Busan", country: "South Korea", lat: 35.166668, lng: 129.066666, image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=800&h=500&fit=crop" },
-  { name: "Antwerp", country: "Belgium", lat: 51.260197, lng: 4.402771, image: "https://images.unsplash.com/photo-1564221710304-0b37c8b9d729?w=800&h=500&fit=crop&sig=antwerp" },
-  { name: "Santos", country: "Brazil", lat: -23.9618, lng: -46.3322, image: "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&h=500&fit=crop" },
-  { name: "Jebel Ali", country: "UAE", lat: 25.0130, lng: 55.1090, image: "https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?w=800&h=500&fit=crop" },
-  { name: "Port Klang", country: "Malaysia", lat: 3.0048, lng: 101.3933, image: "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=800&h=500&fit=crop" },
+  { name: "Mumbai", country: "India", lat: 19.0760, lng: 72.8777, image: "/fargomeridian.com/assets/external/asset-018.jpg" },
+  { name: "Tokyo", country: "Japan", lat: 35.6762, lng: 139.6503, image: "/fargomeridian.com/assets/external/asset-012.jpg" },
+  { name: "New York", country: "USA", lat: 40.7128, lng: -74.0060, image: "/fargomeridian.com/assets/external/asset-004.jpg" },
+  { name: "Busan", country: "South Korea", lat: 35.166668, lng: 129.066666, image: "/fargomeridian.com/assets/external/asset-024.jpg" },
+  { name: "Antwerp", country: "Belgium", lat: 51.260197, lng: 4.402771, image: "/fargomeridian.com/assets/external/asset-016.jpg&sig=antwerp" },
+  { name: "Santos", country: "Brazil", lat: -23.9618, lng: -46.3322, image: "/fargomeridian.com/assets/external/asset-003.jpg" },
+  { name: "Jebel Ali", country: "UAE", lat: 25.0130, lng: 55.1090, image: "/fargomeridian.com/assets/external/asset-023.jpg" },
+  { name: "Port Klang", country: "Malaysia", lat: 3.0048, lng: 101.3933, image: "/fargomeridian.com/assets/external/asset-026.jpg" },
 ];
 
 export default function GlobalNetworks() {

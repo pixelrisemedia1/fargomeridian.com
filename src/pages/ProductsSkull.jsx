@@ -4,7 +4,7 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "Processed Skull", image: "https://pmisg.com/wp-content/uploads/2016/09/IMG_9925-300x300.jpg", page: "ProductsProcessedSkull" },
+  { name: "Processed Skull", image: "/fargomeridian.com/assets/external/asset-145.jpg", page: "ProductsProcessedSkull" },
 ];
 
 export default function ProductsSkull() {

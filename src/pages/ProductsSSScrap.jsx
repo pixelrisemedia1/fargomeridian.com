@@ -4,11 +4,11 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const subcategories = [
-  { name: "Solid", image: "https://pmisg.com/wp-content/uploads/2016/09/1-23-300x300.jpg", page: "ProductsSSSolid" },
+  { name: "Solid", image: "/fargomeridian.com/assets/external/asset-041.jpg", page: "ProductsSSSolid" },
 ];
 
 const products = [
-  { name: "Turnings", image: "https://pmisg.com/wp-content/uploads/2016/09/SS-Turnings-600x600.jpg", page: "ProductsSSTurnings" },
+  { name: "Turnings", image: "/fargomeridian.com/assets/external/asset-158.jpg", page: "ProductsSSTurnings" },
 ];
 
 export default function ProductsSSScrap() {

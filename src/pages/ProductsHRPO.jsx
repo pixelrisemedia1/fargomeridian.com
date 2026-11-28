@@ -11,7 +11,7 @@ export default function ProductsHRPO() {
   return (
     <ProductTemplate
       title="HRPO / CR1B Sheets"
-      image="https://pmisg.com/wp-content/uploads/2016/09/HRPO-600x547.jpg"
+      image="/fargomeridian.com/assets/external/asset-139.jpg"
       description="HRPO/ CR1B Sheets"
       specifications={specifications}
     />

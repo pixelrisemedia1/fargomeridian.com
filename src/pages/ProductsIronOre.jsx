@@ -4,8 +4,8 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "Iron Ore Lumps", image: "https://pmisg.com/wp-content/uploads/2016/09/1-26-300x300.jpg", page: "ProductsIronOreLumps" },
-  { name: "Iron Ore Fines", image: "https://pmisg.com/wp-content/uploads/2016/09/2-17-300x300.jpg", page: "ProductsIronOreFines" },
+  { name: "Iron Ore Lumps", image: "/fargomeridian.com/assets/external/asset-043.jpg", page: "ProductsIronOreLumps" },
+  { name: "Iron Ore Fines", image: "/fargomeridian.com/assets/external/asset-067.jpg", page: "ProductsIronOreFines" },
 ];
 
 export default function ProductsIronOre() {

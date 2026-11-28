@@ -11,7 +11,7 @@ export default function ProductsHRCoils() {
   return (
     <ProductTemplate
       title="HR Coils"
-      image="https://pmisg.com/wp-content/uploads/2016/09/HR-COIL.2-600x530.jpg"
+      image="/fargomeridian.com/assets/external/asset-135.jpg"
       description="Wide range of Hot-Rolled Coils in variety of standards ranging from Mild Steels to High-Tensile strength steels are available. Variable sizes of cut sheets, coils and various surface finishes such as Black finish, Pickled finish etc can be supplied as per customer's requirement."
       specifications={specifications}
     />

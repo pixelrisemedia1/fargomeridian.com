@@ -4,16 +4,16 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const subcategories = [
-  { name: "HR", image: "https://pmisg.com/wp-content/uploads/2016/09/HR-COIL.2-300x300.jpg", page: "ProductsHR" },
-  { name: "CR", image: "https://pmisg.com/wp-content/uploads/2016/09/CR-Coil.1-300x300.jpg", page: "ProductsCR" },
+  { name: "HR", image: "/fargomeridian.com/assets/external/asset-134.jpg", page: "ProductsHR" },
+  { name: "CR", image: "/fargomeridian.com/assets/external/asset-099.jpg", page: "ProductsCR" },
 ];
 
 const products = [
-  { name: "Electro Galvanized Coils", image: "https://pmisg.com/wp-content/uploads/2016/09/EG-coil-cover.1-1-300x300.jpg", page: "ProductsElectroGalvanizedCoils" },
-  { name: "Galvanized Coils", image: "https://pmisg.com/wp-content/uploads/2016/09/1.-2-300x300.jpg", page: "ProductsGalvanizedCoils" },
-  { name: "Galvalume Coils", image: "https://pmisg.com/wp-content/uploads/2016/09/1.-1-300x300.jpg", page: "ProductsGalvalumeCoils" },
-  { name: "Galvanneal Coils", image: "https://pmisg.com/wp-content/uploads/2016/09/2.-3-300x300.jpg", page: "ProductsGalvannealCoils" },
-  { name: "Tinplate Coils", image: "https://pmisg.com/wp-content/uploads/2016/09/1.-4-300x300.jpg", page: "ProductsTinplateCoils" },
+  { name: "Electro Galvanized Coils", image: "/fargomeridian.com/assets/external/asset-124.jpg", page: "ProductsElectroGalvanizedCoils" },
+  { name: "Galvanized Coils", image: "/fargomeridian.com/assets/external/asset-056.jpg", page: "ProductsGalvanizedCoils" },
+  { name: "Galvalume Coils", image: "/fargomeridian.com/assets/external/asset-053.jpg", page: "ProductsGalvalumeCoils" },
+  { name: "Galvanneal Coils", image: "/fargomeridian.com/assets/external/asset-078.jpg", page: "ProductsGalvannealCoils" },
+  { name: "Tinplate Coils", image: "/fargomeridian.com/assets/external/asset-059.jpg", page: "ProductsTinplateCoils" },
 ];
 
 export default function ProductsFlat() {

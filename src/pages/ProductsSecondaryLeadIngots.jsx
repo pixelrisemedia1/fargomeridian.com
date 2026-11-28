@@ -5,7 +5,7 @@ export default function ProductsSecondaryLeadIngots() {
   return (
     <ProductTemplate
       title="Secondary Lead Ingots"
-      image="https://pmisg.com/wp-content/uploads/2016/11/Secondary_Lead_Ingots.jpg"
+      image="/fargomeridian.com/assets/external/asset-220.jpg"
       description="We can supply secondary Lead Ingots regularly in container loads."
     />
   );

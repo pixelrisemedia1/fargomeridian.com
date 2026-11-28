@@ -5,7 +5,7 @@ export default function ProductsMSBillets() {
   return (
     <ProductTemplate
       title="MS Billets"
-      image="https://pmisg.com/wp-content/uploads/2016/09/MS-Billets-600x433.jpg"
+      image="/fargomeridian.com/assets/external/asset-149.jpg"
       description="Mild Steel Billets which are also called Non-Alloy Steel Billets. They are useful for making construction bars and other structural steel."
     >
       <div className="mb-8">

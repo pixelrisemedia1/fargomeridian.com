@@ -21,7 +21,7 @@ export default function VisionMission() {
               </p>
             </div>
             <img
-              src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=400&h=250&fit=crop"
+              src="/fargomeridian.com/assets/external/asset-007.jpg"
               alt="Vision"
               className="w-full md:w-80 h-48 object-cover rounded-lg"
             />
@@ -36,7 +36,7 @@ export default function VisionMission() {
               </p>
             </div>
             <img
-              src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=400&h=250&fit=crop"
+              src="/fargomeridian.com/assets/external/asset-011.jpg"
               alt="Recycle"
               className="w-full md:w-80 h-48 object-cover rounded-lg"
             />
@@ -51,7 +51,7 @@ export default function VisionMission() {
               </p>
             </div>
             <img
-              src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop"
+              src="/fargomeridian.com/assets/external/asset-014.jpg"
               alt="Core Values"
               className="w-full md:w-80 h-48 object-cover rounded-lg"
             />

@@ -5,7 +5,7 @@ export default function ProductsCoverSheets() {
   return (
     <ProductTemplate
       title="Cover Sheets"
-      image="https://pmisg.com/wp-content/uploads/2016/09/IMG_1425-600x600.jpg"
+      image="/fargomeridian.com/assets/external/asset-143.jpg"
       description="Cover Sheets: Mostly mix of EG, GI, CR sheets etc of mixed thickness, length & width."
     />
   );

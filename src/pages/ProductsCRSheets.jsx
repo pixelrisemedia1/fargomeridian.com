@@ -12,7 +12,7 @@ export default function ProductsCRSheets() {
   return (
     <ProductTemplate
       title="CR Sheets"
-      image="https://pmisg.com/wp-content/uploads/2016/09/CR-SHEETS.2-600x600.jpg"
+      image="/fargomeridian.com/assets/external/asset-103.jpg"
       description="We offer Cold Rolled Sheets which are manufactured in compliance with international quality standards. These are available in various grades and sizes to fulfill the specific requirements of the clients:"
       specifications={specifications}
     />

@@ -10,7 +10,7 @@ export default function ProductsSecondaryAluminiumIngots() {
   return (
     <ProductTemplate
       title="Secondary Aluminium Ingots"
-      image="https://pmisg.com/wp-content/uploads/2016/11/20160801_170100-600x600.jpg"
+      image="/fargomeridian.com/assets/external/asset-218.jpg"
       description="We can supply secondary Aluminium Ingots (with Al 96%+) on regular basis in container loads. It can be also supplied in other sizes & weight."
       specifications={specifications}
     />

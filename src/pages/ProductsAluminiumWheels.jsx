@@ -5,7 +5,7 @@ export default function ProductsAluminiumWheels() {
   return (
     <ProductTemplate
       title="Aluminium Wheels"
-      image="https://pmisg.com/wp-content/uploads/2016/09/1-4-600x600.jpg"
+      image="/fargomeridian.com/assets/external/asset-049.jpg"
       description="We offer Aluminium Wheel scrap in Whole & Broken form as per customer's requirement."
     />
   );

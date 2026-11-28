@@ -4,13 +4,13 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "Aluminium Ingots", image: "https://pmisg.com/wp-content/uploads/2016/09/Clean_Aluminium_ingot_99_7_-300x300.jpg", page: "ProductsAluminiumIngots" },
-  { name: "Copper Cathodes", image: "https://pmisg.com/wp-content/uploads/2016/09/1-1-300x300.jpg", page: "ProductsCopperCathodes" },
-  { name: "Lead Ingots", image: "https://pmisg.com/wp-content/uploads/2016/09/1-2-300x300.jpg", page: "ProductsLeadIngots" },
-  { name: "Nickel Cathodes", image: "https://pmisg.com/wp-content/uploads/2016/09/Nickel-4x4_r-300x300.jpg", page: "ProductsNickelCathodes" },
-  { name: "SS Coils", image: "https://pmisg.com/wp-content/uploads/2016/09/Stainless-Steel-Coils1-300x300.jpg", page: "ProductsSSCoils" },
-  { name: "SS Sheets", image: "https://pmisg.com/wp-content/uploads/2016/09/stainless-steel-sheet-300x300.jpg", page: "ProductsSSSheets" },
-  { name: "SS Pipes", image: "https://pmisg.com/wp-content/uploads/2016/09/stainless-steel-seamless-pipe-300x300.jpg", page: "ProductsSSPipes" },
+  { name: "Aluminium Ingots", image: "/fargomeridian.com/assets/external/asset-106.jpg", page: "ProductsAluminiumIngots" },
+  { name: "Copper Cathodes", image: "/fargomeridian.com/assets/external/asset-028.jpg", page: "ProductsCopperCathodes" },
+  { name: "Lead Ingots", image: "/fargomeridian.com/assets/external/asset-036.jpg", page: "ProductsLeadIngots" },
+  { name: "Nickel Cathodes", image: "/fargomeridian.com/assets/external/asset-152.jpg", page: "ProductsNickelCathodes" },
+  { name: "SS Coils", image: "/fargomeridian.com/assets/external/asset-162.jpg", page: "ProductsSSCoils" },
+  { name: "SS Sheets", image: "/fargomeridian.com/assets/external/asset-213.jpg", page: "ProductsSSSheets" },
+  { name: "SS Pipes", image: "/fargomeridian.com/assets/external/asset-211.jpg", page: "ProductsSSPipes" },
 ];
 
 export default function ProductsNonFerrous() {

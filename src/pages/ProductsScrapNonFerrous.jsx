@@ -4,18 +4,18 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const subcategories = [
-  { name: "SS Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/1-23-300x300.jpg", page: "ProductsSSScrap" },
+  { name: "SS Scrap", image: "/fargomeridian.com/assets/external/asset-041.jpg", page: "ProductsSSScrap" },
 ];
 
 const products = [
-  { name: "Clean Aluminium Extrusion Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-89-300x300.jpg", page: "ProductsCleanAluminiumExtrusion" },
-  { name: "Aluminium Wheels", image: "https://pmisg.com/wp-content/uploads/2016/09/1-4-300x300.jpg", page: "ProductsAluminiumWheels" },
-  { name: "Mix SS Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-85-300x300.jpg", page: "ProductsMixSSScrap" },
-  { name: "Brass & Copper Mix Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-86-300x300.jpg", page: "ProductsBrassCopperMix" },
-  { name: "UBC Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-87-300x300.jpg", page: "ProductsUBCScrap" },
-  { name: "Lead Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/Lead-Scrap1-300x300.jpg", page: "ProductsLeadScrap" },
-  { name: "Copper Wire Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-88-300x300.jpg", page: "ProductsCopperWireScrap" },
-  { name: "Mix Copper Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-21-300x300.jpg", page: "ProductsMixCopperScrap" },
+  { name: "Clean Aluminium Extrusion Scrap", image: "/fargomeridian.com/assets/external/asset-188.jpg", page: "ProductsCleanAluminiumExtrusion" },
+  { name: "Aluminium Wheels", image: "/fargomeridian.com/assets/external/asset-048.jpg", page: "ProductsAluminiumWheels" },
+  { name: "Mix SS Scrap", image: "/fargomeridian.com/assets/external/asset-180.jpg", page: "ProductsMixSSScrap" },
+  { name: "Brass & Copper Mix Scrap", image: "/fargomeridian.com/assets/external/asset-182.jpg", page: "ProductsBrassCopperMix" },
+  { name: "UBC Scrap", image: "/fargomeridian.com/assets/external/asset-184.jpg", page: "ProductsUBCScrap" },
+  { name: "Lead Scrap", image: "/fargomeridian.com/assets/external/asset-146.jpg", page: "ProductsLeadScrap" },
+  { name: "Copper Wire Scrap", image: "/fargomeridian.com/assets/external/asset-186.jpg", page: "ProductsCopperWireScrap" },
+  { name: "Mix Copper Scrap", image: "/fargomeridian.com/assets/external/asset-170.jpg", page: "ProductsMixCopperScrap" },
 ];
 
 export default function ProductsScrapNonFerrous() {

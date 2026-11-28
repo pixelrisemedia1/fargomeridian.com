@@ -5,7 +5,7 @@ export default function ProductsProcessedSkull() {
   return (
     <ProductTemplate
       title="Processed Skull"
-      image="https://pmisg.com/wp-content/uploads/2016/09/IMG_9925-1-600x600.jpg"
+      image="/fargomeridian.com/assets/external/asset-144.jpg"
       description="Processed Skull generated from residues of EAF furnace in Fe 70% – 90% are supplied."
     >
       <div className="mt-8">
@@ -18,12 +18,12 @@ export default function ProductsProcessedSkull() {
       </div>
       <div className="grid grid-cols-2 gap-4 mt-8">
         <img
-          src="https://pmisg.com/wp-content/uploads/2016/09/2-17.jpg"
+          src="/fargomeridian.com/assets/external/asset-068.jpg"
           alt="Processed Skull 2"
           className="w-full h-48 object-contain rounded-lg shadow-md bg-gray-50"
         />
         <img
-          src="https://pmisg.com/wp-content/uploads/2016/09/3-2.jpg"
+          src="/fargomeridian.com/assets/external/asset-092.jpg"
           alt="Processed Skull 3"
           className="w-full h-48 object-contain rounded-lg shadow-md bg-gray-50"
         />

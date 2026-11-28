@@ -5,7 +5,7 @@ export default function ProductsMillScaleProduct() {
   return (
     <ProductTemplate
       title="Mill Scale"
-      image="https://pmisg.com/wp-content/uploads/2016/09/2016-06-29-PHOTO-00000109-600x600.jpg"
+      image="/fargomeridian.com/assets/external/asset-088.jpg"
     >
       <div className="mb-8">
         <h3 className="text-xl font-bold text-[#3a3a3a] mb-4">Specification:</h3>

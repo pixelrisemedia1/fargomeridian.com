@@ -11,7 +11,7 @@ export default function ProductsHRSheets() {
   return (
     <ProductTemplate
       title="HR Sheets"
-      image="https://pmisg.com/wp-content/uploads/2016/09/HR-Sheets.2-600x577.jpg"
+      image="/fargomeridian.com/assets/external/asset-137.jpg"
       description="Wide range of Hot-Rolled Sheets in variety of standards ranging from Mild Steels to High-Tensile strength steels are available. Variable sizes of cut sheets, coils and various surface finishes such as Black finish, Pickled finish etc can be supplied as per customer's requirement."
       specifications={specifications}
     />

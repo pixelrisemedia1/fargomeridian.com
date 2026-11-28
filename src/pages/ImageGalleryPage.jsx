@@ -8,34 +8,34 @@ const allSiteImages = [
   { id: "logo-2", src: "/fargomeridian.com/assets/source-image-07.png", alt: "Fargo Meridian Logo", category: "Branding" },
 
   // About - Corporate Profile
-  { id: "about-1", src: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&h=400&fit=crop", alt: "Business Meeting", category: "About" },
-  { id: "about-2", src: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600&h=400&fit=crop", alt: "Team Discussion", category: "About" },
+  { id: "about-1", src: "/fargomeridian.com/assets/external/asset-027.jpg", alt: "Business Meeting", category: "About" },
+  { id: "about-2", src: "/fargomeridian.com/assets/external/asset-008.jpg", alt: "Team Discussion", category: "About" },
 
   // About - Executive Director's Message
   { id: "exec-director", src: "/fargomeridian.com/assets/source-image-08.png", alt: "Evgeni Lerner - Executive Director", category: "About" },
 
   // About - Vision / Mission / Core Values
-  { id: "vision-1", src: "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=400&h=250&fit=crop", alt: "Vision", category: "About" },
-  { id: "vision-2", src: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=400&h=250&fit=crop", alt: "Mission - Recycle", category: "About" },
-  { id: "vision-3", src: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop", alt: "Core Values", category: "About" },
+  { id: "vision-1", src: "/fargomeridian.com/assets/external/asset-007.jpg", alt: "Vision", category: "About" },
+  { id: "vision-2", src: "/fargomeridian.com/assets/external/asset-011.jpg", alt: "Mission - Recycle", category: "About" },
+  { id: "vision-3", src: "/fargomeridian.com/assets/external/asset-014.jpg", alt: "Core Values", category: "About" },
 
   // Global Networks
   { id: "world-map", src: "/fargomeridian.com/assets/source-image-09.png", alt: "World Map with Network Locations", category: "Global Networks" },
-  { id: "city-singapore", src: "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=800&h=500&fit=crop", alt: "Singapore", category: "Global Networks" },
-  { id: "city-rotterdam", src: "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800&h=500&fit=crop", alt: "Rotterdam, Netherlands", category: "Global Networks" },
-  { id: "city-shanghai", src: "https://images.unsplash.com/photo-1548919973-5cef591cdbc9?w=800&h=500&fit=crop", alt: "Shanghai, China", category: "Global Networks" },
-  { id: "city-dubai", src: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&h=500&fit=crop", alt: "Dubai, UAE", category: "Global Networks" },
-  { id: "city-losangeles", src: "https://images.unsplash.com/photo-1580655653885-65763b2597d0?w=800&h=500&fit=crop", alt: "Los Angeles, USA", category: "Global Networks" },
-  { id: "city-hamburg", src: "https://images.unsplash.com/photo-1564221710304-0b37c8b9d729?w=800&h=500&fit=crop", alt: "Hamburg, Germany", category: "Global Networks" },
+  { id: "city-singapore", src: "/fargomeridian.com/assets/external/asset-009.jpg", alt: "Singapore", category: "Global Networks" },
+  { id: "city-rotterdam", src: "/fargomeridian.com/assets/external/asset-025.jpg", alt: "Rotterdam, Netherlands", category: "Global Networks" },
+  { id: "city-shanghai", src: "/fargomeridian.com/assets/external/asset-013.jpg", alt: "Shanghai, China", category: "Global Networks" },
+  { id: "city-dubai", src: "/fargomeridian.com/assets/external/asset-006.jpg", alt: "Dubai, UAE", category: "Global Networks" },
+  { id: "city-losangeles", src: "/fargomeridian.com/assets/external/asset-021.jpg", alt: "Los Angeles, USA", category: "Global Networks" },
+  { id: "city-hamburg", src: "/fargomeridian.com/assets/external/asset-016.jpg", alt: "Hamburg, Germany", category: "Global Networks" },
   { id: "city-hongkong", src: "/fargomeridian.com/assets/source-image-10.png", alt: "Hong Kong Skyline", category: "Global Networks" },
-  { id: "city-mumbai", src: "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800&h=500&fit=crop", alt: "Mumbai, India", category: "Global Networks" },
-  { id: "city-tokyo", src: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&h=500&fit=crop", alt: "Tokyo, Japan", category: "Global Networks" },
-  { id: "city-newyork", src: "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&h=500&fit=crop", alt: "New York, USA", category: "Global Networks" },
-  { id: "city-busan", src: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=800&h=500&fit=crop", alt: "Busan, South Korea", category: "Global Networks" },
-  { id: "city-antwerp", src: "https://images.unsplash.com/photo-1564221710304-0b37c8b9d729?w=800&h=500&fit=crop&sig=antwerp", alt: "Antwerp, Belgium", category: "Global Networks" },
-  { id: "city-santos", src: "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&h=500&fit=crop", alt: "Santos, Brazil", category: "Global Networks" },
-  { id: "city-jebelali", src: "https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?w=800&h=500&fit=crop", alt: "Jebel Ali, UAE", category: "Global Networks" },
-  { id: "city-portklang", src: "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=800&h=500&fit=crop", alt: "Port Klang, Malaysia", category: "Global Networks" },
+  { id: "city-mumbai", src: "/fargomeridian.com/assets/external/asset-018.jpg", alt: "Mumbai, India", category: "Global Networks" },
+  { id: "city-tokyo", src: "/fargomeridian.com/assets/external/asset-012.jpg", alt: "Tokyo, Japan", category: "Global Networks" },
+  { id: "city-newyork", src: "/fargomeridian.com/assets/external/asset-004.jpg", alt: "New York, USA", category: "Global Networks" },
+  { id: "city-busan", src: "/fargomeridian.com/assets/external/asset-024.jpg", alt: "Busan, South Korea", category: "Global Networks" },
+  { id: "city-antwerp", src: "/fargomeridian.com/assets/external/asset-016.jpg&sig=antwerp", alt: "Antwerp, Belgium", category: "Global Networks" },
+  { id: "city-santos", src: "/fargomeridian.com/assets/external/asset-003.jpg", alt: "Santos, Brazil", category: "Global Networks" },
+  { id: "city-jebelali", src: "/fargomeridian.com/assets/external/asset-023.jpg", alt: "Jebel Ali, UAE", category: "Global Networks" },
+  { id: "city-portklang", src: "/fargomeridian.com/assets/external/asset-026.jpg", alt: "Port Klang, Malaysia", category: "Global Networks" },
   
   // Products - Aluminium
   { id: "prod-aluminium", src: "/fargomeridian.com/assets/source-image-03.png", alt: "Aluminium", category: "Products" },

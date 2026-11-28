@@ -11,7 +11,7 @@ export default function ProductsEndPlates() {
   return (
     <ProductTemplate
       title="End Plates"
-      image="https://pmisg.com/wp-content/uploads/2016/09/End-Plates-600x324.jpg"
+      image="/fargomeridian.com/assets/external/asset-128.jpg"
       description="These End Plates are generated during Prime HR plates production."
       specifications={specifications}
     />

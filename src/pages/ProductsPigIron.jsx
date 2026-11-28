@@ -4,7 +4,7 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "Secondary Pig Iron", image: "https://pmisg.com/wp-content/uploads/2016/09/1-3-300x300.jpg", page: "ProductsSecondaryPigIron" },
+  { name: "Secondary Pig Iron", image: "/fargomeridian.com/assets/external/asset-046.jpg", page: "ProductsSecondaryPigIron" },
 ];
 
 export default function ProductsPigIron() {

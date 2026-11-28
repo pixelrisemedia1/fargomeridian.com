@@ -5,7 +5,7 @@ export default function ProductsCastIronBorings() {
   return (
     <ProductTemplate
       title="Cast Iron Borings"
-      image="https://pmisg.com/wp-content/uploads/2016/09/CI-Boring-600x600.jpg"
+      image="/fargomeridian.com/assets/external/asset-098.jpg"
       description="C I Borings (Dry) can be supplied regularly in container loads."
     />
   );

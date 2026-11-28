@@ -4,11 +4,11 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "CR Corner Cutting Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/1-15-300x300.jpg", page: "ProductsCRCornerCutting" },
-  { name: "CR Bundle Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/1-11-300x300.jpg", page: "ProductsCRBundle" },
-  { name: "CR Punching Scrap", image: "https://pmisg.com/wp-content/uploads/2016/09/1.-12-300x300.jpg", page: "ProductsCRPunching" },
-  { name: "Cast Iron Borings", image: "https://pmisg.com/wp-content/uploads/2016/09/1-14-300x300.jpg", page: "ProductsCastIronBorings" },
-  { name: "Foundry Pig Iron", image: "https://pmisg.com/wp-content/uploads/2016/09/foundry-pig-iron-500x500-300x300.jpg", page: "ProductsFoundryPigIron" },
+  { name: "CR Corner Cutting Scrap", image: "/fargomeridian.com/assets/external/asset-031.jpg", page: "ProductsCRCornerCutting" },
+  { name: "CR Bundle Scrap", image: "/fargomeridian.com/assets/external/asset-029.jpg", page: "ProductsCRBundle" },
+  { name: "CR Punching Scrap", image: "/fargomeridian.com/assets/external/asset-055.jpg", page: "ProductsCRPunching" },
+  { name: "Cast Iron Borings", image: "/fargomeridian.com/assets/external/asset-030.jpg", page: "ProductsCastIronBorings" },
+  { name: "Foundry Pig Iron", image: "/fargomeridian.com/assets/external/asset-202.jpg", page: "ProductsFoundryPigIron" },
 ];
 
 export default function ProductsFoundry() {

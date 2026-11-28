@@ -4,8 +4,8 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "HR Coils", image: "https://pmisg.com/wp-content/uploads/2016/09/HR-COIL.2-300x300.jpg", page: "ProductsHRCoils" },
-  { name: "HR Sheets", image: "https://pmisg.com/wp-content/uploads/2016/09/HR-Sheets.2-300x300.jpg", page: "ProductsHRSheets" },
+  { name: "HR Coils", image: "/fargomeridian.com/assets/external/asset-134.jpg", page: "ProductsHRCoils" },
+  { name: "HR Sheets", image: "/fargomeridian.com/assets/external/asset-136.jpg", page: "ProductsHRSheets" },
 ];
 
 export default function ProductsHR() {

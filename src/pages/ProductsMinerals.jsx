@@ -4,8 +4,8 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const categories = [
-  { name: "Iron Ore", image: "https://pmisg.com/wp-content/uploads/2016/09/1-26-300x300.jpg", page: "ProductsIronOre" },
-  { name: "Mill Scale", image: "https://pmisg.com/wp-content/uploads/2016/09/2-16-300x300.jpg", page: "ProductsMillScale" },
+  { name: "Iron Ore", image: "/fargomeridian.com/assets/external/asset-043.jpg", page: "ProductsIronOre" },
+  { name: "Mill Scale", image: "/fargomeridian.com/assets/external/asset-065.jpg", page: "ProductsMillScale" },
 ];
 
 export default function ProductsMinerals() {

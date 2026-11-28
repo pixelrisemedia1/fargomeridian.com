@@ -4,8 +4,8 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "CR Coils", image: "https://pmisg.com/wp-content/uploads/2016/09/CR-Coil.1-300x300.jpg", page: "ProductsCRCoils" },
-  { name: "CR Sheets", image: "https://pmisg.com/wp-content/uploads/2016/09/CR-SHEETS.2-300x300.jpg", page: "ProductsCRSheets" },
+  { name: "CR Coils", image: "/fargomeridian.com/assets/external/asset-099.jpg", page: "ProductsCRCoils" },
+  { name: "CR Sheets", image: "/fargomeridian.com/assets/external/asset-102.jpg", page: "ProductsCRSheets" },
 ];
 
 export default function ProductsCR() {

@@ -4,8 +4,8 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const subcategories = [
-  { name: "Ferrous", image: "https://pmisg.com/wp-content/uploads/2016/09/HMSscrap-300x300.jpg", page: "ProductsScrapFerrous" },
-  { name: "Non-Ferrous", image: "https://pmisg.com/wp-content/uploads/2016/09/1-23-300x300.jpg", page: "ProductsScrapNonFerrous" },
+  { name: "Ferrous", image: "/fargomeridian.com/assets/external/asset-132.jpg", page: "ProductsScrapFerrous" },
+  { name: "Non-Ferrous", image: "/fargomeridian.com/assets/external/asset-041.jpg", page: "ProductsScrapNonFerrous" },
 ];
 
 export default function ProductsScrap() {

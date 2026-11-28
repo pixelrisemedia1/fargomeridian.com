@@ -4,9 +4,9 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const subcategories = [
-  { name: "Flat", image: "https://pmisg.com/wp-content/uploads/2016/09/HR-COIL.2-300x300.jpg", page: "ProductsFlat" },
-  { name: "Long", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-81-300x300.jpg", page: "ProductsLong" },
-  { name: "Pipes", image: "https://pmisg.com/wp-content/uploads/2016/09/2pipe-1-300x300.png", page: "ProductsPipes" },
+  { name: "Flat", image: "/fargomeridian.com/assets/external/asset-134.jpg", page: "ProductsFlat" },
+  { name: "Long", image: "/fargomeridian.com/assets/external/asset-173.jpg", page: "ProductsLong" },
+  { name: "Pipes", image: "/fargomeridian.com/assets/external/asset-089.png", page: "ProductsPipes" },
 ];
 
 export default function ProductsFerrous() {

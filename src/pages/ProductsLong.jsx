@@ -4,9 +4,9 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "Deformed Bars", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-81-300x300.jpg", page: "ProductsDeformedBars" },
-  { name: "MS Billets", image: "https://pmisg.com/wp-content/uploads/2016/09/MS-Billets-300x300.jpg", page: "ProductsMSBillets" },
-  { name: "Wire Rods", image: "https://pmisg.com/wp-content/uploads/2016/09/Prime-Wire-Rods-300x300.jpg", page: "ProductsWireRods" },
+  { name: "Deformed Bars", image: "/fargomeridian.com/assets/external/asset-173.jpg", page: "ProductsDeformedBars" },
+  { name: "MS Billets", image: "/fargomeridian.com/assets/external/asset-148.jpg", page: "ProductsMSBillets" },
+  { name: "Wire Rods", image: "/fargomeridian.com/assets/external/asset-155.jpg", page: "ProductsWireRods" },
 ];
 
 export default function ProductsLong() {

@@ -70,7 +70,7 @@ export default function Contact() {
         {/* Contact Form */}
         <div className="grid md:grid-cols-2 gap-10">
           <img
-            src="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=600&h=400&fit=crop"
+            src="/fargomeridian.com/assets/external/asset-001.jpg"
             alt="Contact"
             className="w-full h-72 object-cover rounded-lg"
           />

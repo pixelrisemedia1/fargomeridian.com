@@ -4,10 +4,10 @@ import { createPageUrl } from "../utils";
 import ProductSidebar from "../components/products/ProductSidebar";
 
 const products = [
-  { name: "Granules", image: "https://pmisg.com/wp-content/uploads/2016/09/collage-94-300x300.jpg", page: "ProductsGranules" },
-  { name: "HDPE", image: "https://pmisg.com/wp-content/uploads/2016/09/DSC01584-300x300.jpg", page: "ProductsHDPE" },
-  { name: "LDPE", image: "https://pmisg.com/wp-content/uploads/2016/09/1-5-300x300.jpg", page: "ProductsLDPE" },
-  { name: "PP", image: "https://pmisg.com/wp-content/uploads/2016/09/DSC01576-300x300.jpg", page: "ProductsPP" },
+  { name: "Granules", image: "/fargomeridian.com/assets/external/asset-196.jpg", page: "ProductsGranules" },
+  { name: "HDPE", image: "/fargomeridian.com/assets/external/asset-122.jpg", page: "ProductsHDPE" },
+  { name: "LDPE", image: "/fargomeridian.com/assets/external/asset-050.jpg", page: "ProductsLDPE" },
+  { name: "PP", image: "/fargomeridian.com/assets/external/asset-120.jpg", page: "ProductsPP" },
 ];
 
 export default function ProductsPlastics() {
